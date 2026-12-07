@@ -1,0 +1,19 @@
+# Game packages are distributed through GitHub Releases.
+*.wotmod
+/build/
+/dist/
+
+# Local Python files and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local settings and game logs
+.env
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
